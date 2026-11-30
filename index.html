@@ -66,12 +66,13 @@
   .apartment-info li{margin:6px 0}
   footer{padding:32px 0;color:var(--muted);font-size:12px;text-align:center}
   /* detail sheet */
-  dialog{border:0;border-radius:18px;width:min(720px,calc(100% - 32px));max-width:720px;margin:auto;max-height:min(88vh,calc(100dvh - 32px));padding:0;background:var(--bg);color:var(--ink);box-shadow:0 24px 72px rgba(0,0,0,.2);overscroll-behavior:contain}
+  dialog{border:1px solid var(--line);border-radius:24px;width:min(720px,calc(100% - 32px));max-width:720px;margin:auto;max-height:min(86vh,calc(100dvh - 48px));padding:0;background:var(--bg);color:var(--ink);box-shadow:0 24px 72px rgba(0,0,0,.24)}
+  dialog[open]{display:flex;flex-direction:column;overflow:hidden}
   dialog::backdrop{background:rgba(0,0,0,.45)}
-  .sheet-head{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+  .sheet-head{flex:0 0 auto;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
   .sheet-head h2{font-size:22px}
   .close{border:0;background:var(--line);width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer}
-  .sheet-body{padding:20px}
+  .sheet-body{padding:20px;overflow-y:auto;min-height:0;overscroll-behavior:contain}
   .sheet-body h4{margin:18px 0 6px;font-size:15px}
   .sheet-body ul,.sheet-body ol{padding-left:20px}
   .place-category+.place-category{margin-top:24px}
@@ -154,7 +155,7 @@
       <button class="card" data-open="essentials"><h3>Essentials</h3><span>Grocery, transport, pharmacy &amp; safety</span></button>
       <button class="card wide" data-open="run"><h3>Running &amp; Walking Routes</h3><span>Scenic routes from the doorstep</span></button>
     </div>
-    <div class="wifi">Wi-Fi: <b>SL_GUEST_WIFI</b> · <b>SL_GUEST_WIFI_5G</b> · Password in your check-in message</div>
+    <div class="wifi">Wi-Fi: <b>GUEST_WIFI</b> · <b>GUEST_WIFI_5G</b> · Password in your check-in message</div>
   </section>
 
   <!-- ====== APARTMENT ====== -->
@@ -768,7 +769,7 @@
 
 <dialog id="essentials"><div class="sheet-head"><h2>Essentials</h2><button class="close" aria-label="Close">×</button></div><div class="sheet-body">
   <h4>Wi-Fi</h4>
-  <div class="wifi">Networks: <b>SL_GUEST_WIFI</b> · <b>SL_GUEST_WIFI_5G</b> · Password is in your check-in message</div>
+  <div class="wifi">Networks: <b>GUEST_WIFI</b> · <b>GUEST_WIFI_5G</b> · Password is in your check-in message</div>
   <h4>Groceries &amp; basics</h4>
   <ul>
     <li><b>Netto</b>, Store Kongensgade 49 (5 min): best value and open Sundays.</li>
