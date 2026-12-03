@@ -6,10 +6,10 @@ const contentRequest = fetch('/assets/guide-content.json').then((response) => {
 
 const navItems = [
   { label: 'Home', href: '/', icon: '⌂', key: 'home' },
-  { label: 'Arrive / Leave', href: '/arrive-leave/', icon: '⌁', key: 'arrive-leave' },
-  { label: 'Picks', href: '/explore/', icon: '◎', key: 'explore' },
-  { label: 'Apartment', href: '/the-apartment/', icon: '▤', key: 'the-apartment' },
-  { label: 'Contact', href: '/contact/', icon: '⌕', key: 'contact' },
+  { label: 'Arrive / Leave', href: '/arrive-leave.html', icon: '⌁', key: 'arrive-leave' },
+  { label: 'Picks', href: '/explore.html', icon: '◎', key: 'explore' },
+  { label: 'Apartment', href: '/the-apartment.html', icon: '▤', key: 'the-apartment' },
+  { label: 'Contact', href: '/contact.html', icon: '⌕', key: 'contact' },
 ];
 
 const routePages = {
@@ -18,7 +18,7 @@ const routePages = {
     eyebrow: 'Before you arrive',
     lead: 'A few simple things to prepare before your flight.',
     contentKey: 'fly',
-    image: '/assets/photos/explore/neighbourhood-poster.webp',
+    image: '/assets/photos/explore.htmlneighbourhood-poster.webp',
     imageAlt: 'A map of the neighbourhood around the apartment',
   },
   'getting-here': {
@@ -26,7 +26,7 @@ const routePages = {
     eyebrow: 'Before you arrive',
     lead: 'The easiest ways to get from the airport and around Copenhagen.',
     contentKey: 'getting',
-    image: '/assets/photos/explore/marble-church.webp',
+    image: '/assets/photos/explore.htmlmarble-church.webp',
     imageAlt: 'The Marble Church in Copenhagen',
   },
   'check-in': {
@@ -34,7 +34,7 @@ const routePages = {
     eyebrow: 'Arrive / Leave',
     lead: 'Check-in from 15:00 · follow these steps to get settled.',
     contentKey: 'checkin',
-    image: '/assets/photos/explore/neighbourhood-poster.webp',
+    image: '/assets/photos/explore.htmlneighbourhood-poster.webp',
     imageAlt: 'A map of the neighbourhood around the apartment',
   },
   'check-out': {
@@ -62,20 +62,20 @@ const routePages = {
     eyebrow: 'During your stay',
     lead: 'Two scenic routes from the doorstep.',
     contentKey: 'run',
-    image: '/assets/photos/explore/kastellet.webp',
+    image: '/assets/photos/explore.htmlkastellet.webp',
     imageAlt: 'The historic Kastellet fortress in Copenhagen',
   },
   'arrive-leave': {
     title: 'Arrive & Leave',
     eyebrow: 'Your stay',
     lead: 'Everything you need for check-in and check-out, in two quick guides.',
-    customContent: '<div class="route-card-grid"><a class="route-card" href="/check-in/"><div><h2>Check In</h2><p>From 15:00 · Step-by-step arrival guide</p></div><span>Open arrival guide →</span></a><a class="route-card" href="/check-out/"><div><h2>Check Out</h2><p>Leaving checklist and key return</p></div><span>Open departure guide →</span></a></div>',
+    customContent: '<div class="route-card-grid"><a class="route-card" href="/check-in.html"><div><h2>Check In</h2><p>From 15:00 · Step-by-step arrival guide</p></div><span>Open arrival guide →</span></a><a class="route-card" href="/check-out.html"><div><h2>Check Out</h2><p>Leaving checklist and key return</p></div><span>Open departure guide →</span></a></div>',
   },
   'the-apartment': {
     title: 'The Apartment',
     eyebrow: 'A few useful details',
     lead: 'Our home in a restored 1880s grain warehouse, set in a quiet courtyard near Amalienborg and the Marble Church.',
-    image: '/assets/photos/explore/marble-church.webp',
+    image: '/assets/photos/explore.htmlmarble-church.webp',
     imageAlt: 'The Marble Church, a few minutes from the apartment',
     customContent: '<p>Our apartment is on the first floor of a restored 1880s grain warehouse, set in a quiet courtyard a few minutes from Amalienborg Palace and the Marble Church.</p><h3>Kitchen</h3><ul><li>There are two faucets; the small one provides both cold and boiling water. Use with caution.</li><li>There is a Nespresso machine, with coffee and tea next to it—please help yourself.</li><li>The tap water is excellent to drink.</li></ul><h3>Bathroom &amp; laundry</h3><ul><li>Shampoo, conditioner, body wash and a hairdryer are provided. Towels are on the beds.</li><li>Our building dates from the 1880s, so hot water can take up to a minute to arrive. Nothing is broken.</li><li>The washer and dryer in the apartment are free to use. Detergent is in the right side of the closet opposite the machine. Please use one pink cupfull of the “Anti kalk” powder for each wash, add it to the detergent drawer.</li><li>When you use the dryer, please empty the water tank in the top-left corner into the toilet.</li></ul><h3>Sleeping &amp; comfort</h3><ul><li>An extra single bed measures 120 × 200 cm.</li><li>A high chair is in the wardrobe in the small bedroom.</li><li>All bedrooms have blackout curtains on the windows.</li><li>Radiators have numbered dials. A setting of 3 is about 20°C; please give it half an hour to warm up.</li><li>There is no air conditioning, but the quiet courtyard means you can leave the windows open. Portable fans are in the closets.</li></ul><h3>Entry &amp; deliveries</h3><p>For deliveries, ask the driver to press “Billund Engsig” on the intercom at the street gate, then buzz them in from the handset by the door. There is a second intercom at the courtyard door, so you may need to buzz twice.</p><h3>Private areas</h3><p>A few spaces are marked private (under the beds and labelled items in wardrobes), and the office stays locked. Thank you for leaving them be.</p><h3>TV</h3><p>Streaming apps are installed, and AirPlay and Chromecast are supported. Your home Netflix or Disney+ library may differ in Denmark.</p><h3>House rules</h3><ul><li>Quiet hours are 22:00–07:00.</li><li>No smoking inside or in the courtyard.</li><li>Maximum 6 guests.</li><li>Please sort rubbish at the courtyard recycling station: food, glass, paper, cardboard, plastic, metal, batteries and electronics. Deposit bottles and cans can be returned at supermarkets.</li><li>Please leave outdoor shoes by the door.</li></ul>',
   },
@@ -124,20 +124,20 @@ async function renderPage() {
 }
 
 const categoryDefinitions = [
-  { match: /^MUST SEE/, key: 'must-see', query: 'must-see', title: 'Must See & Do', filterTitle: 'Must See', image: '/assets/photos/explore/marble-church.webp', pick: 'The Marble Church', summary: 'The classics, plus a few places we keep coming back to.' },
+  { match: /^MUST SEE/, key: 'must-see', query: 'must-see', title: 'Must See & Do', filterTitle: 'Must See', image: '/assets/photos/explore.htmlmarble-church.webp', pick: 'The Marble Church', summary: 'The classics, plus a few places we keep coming back to.' },
   { match: /^COFFEE/, key: 'coffee-bakeries', query: 'coffee-bakeries', title: 'Coffee & Bakeries', image: '/assets/photos/places/buka-bakery.webp', pick: 'Buka Bakery', summary: 'Fresh pastries, excellent coffee and neighbourhood favourites.' },
   { match: /^BREAKFAST/, key: 'breakfast-brunch', query: 'breakfast-brunch', title: 'Breakfast & Brunch', image: '/assets/photos/places/kismet.webp', pick: 'Kismet', summary: 'A good start to a slow Copenhagen morning.' },
   { match: /^SMØRREBRØD|^SMORREBR/, key: 'smorrebrod', query: 'smørrebrød', title: 'Smørrebrød', image: '/assets/photos/places/palaegade.webp', pick: 'Restaurant Amalie', summary: 'Open sandwiches and Danish classics, done properly.' },
   { match: /^DINNER/, key: 'dinner', query: 'dinner', title: 'Dinner', image: '/assets/photos/places/locale-21.webp', pick: 'Bottega Barlie', summary: 'Dinner spots for easy evenings and special occasions.' },
   { match: /^TAKEAWAY/, key: 'takeaway', query: 'takeaway', title: 'Takeaway', image: '/assets/photos/places/district-tonkin.webp', pick: 'District Tonkin', summary: 'Local favourites for a relaxed night in.' },
   { match: /^BARS/, key: 'bars-nightlife', query: 'bars-nightlife', title: 'Bars & Nightlife', image: '/assets/photos/places/bird.webp', pick: 'Bird', summary: 'Cocktails, wine and a few good late-night places.' },
-  { match: /^COPENHAGEN WITH CHILDREN|^FAMILY/, key: 'family', query: 'family', title: 'Copenhagen with Children', image: '/assets/photos/explore/kongens-have-playground.webp', pick: 'Kongens Have', summary: 'Playgrounds, parks and memorable family days.' },
+  { match: /^COPENHAGEN WITH CHILDREN|^FAMILY/, key: 'family', query: 'family', title: 'Copenhagen with Children', image: '/assets/photos/explore.htmlkongens-have-playground.webp', pick: 'Kongens Have', summary: 'Playgrounds, parks and memorable family days.' },
   { match: /^ESSENTIALS/, key: 'essentials', query: 'essentials', title: 'Essentials', image: null, pick: 'Alma', summary: 'Groceries, pharmacy, transport and safety close to home.' },
 ];
 
 const categoryOrder = ['must-see', 'coffee-bakeries', 'breakfast-brunch', 'smorrebrod', 'dinner', 'takeaway', 'bars-nightlife', 'family', 'essentials'];
 const placePhotos = {
-  'the marble church': '/assets/photos/explore/marble-church.webp',
+  'the marble church': '/assets/photos/explore.htmlmarble-church.webp',
   'buka bakery': '/assets/photos/places/buka-bakery.webp',
   'hart bageri': '/assets/photos/places/hart-bageri.webp',
   'bagt': '/assets/photos/places/bagt.webp',
@@ -147,7 +147,7 @@ const placePhotos = {
   'locale 21': '/assets/photos/places/locale-21.webp',
   'district tonkin': '/assets/photos/places/district-tonkin.webp',
   'bird': '/assets/photos/places/bird.webp',
-  'kongens have the kings garden': '/assets/photos/explore/kongens-have-playground.webp',
+  'kongens have the kings garden': '/assets/photos/explore.htmlkongens-have-playground.webp',
 };
 
 function normalizeText(value) {
@@ -215,7 +215,7 @@ function renderExplore(guideContent) {
   }).length;
   const offSeasonCopy = (count) => count ? `${count} seasonal ${count === 1 ? 'pick isn’t' : 'picks aren’t'} on right now. ` : '';
 
-  installShell('explore', `<div class="explore-season"><span class="season-name" id="season-label">${activeSeason === 'summer' ? 'Summer guide' : 'Winter guide'}</span><div class="season-switch" role="group" aria-label="Guide edition"><button type="button" data-season="summer" aria-pressed="${activeSeason === 'summer'}">Summer</button><button type="button" data-season="winter" aria-pressed="${activeSeason === 'winter'}">Winter</button></div></div><p class="season-note" id="season-note"><span id="seasonal-count">${offSeasonCopy(offSeasonCount(activeSeason))}</span><button type="button" id="seasonal-toggle" aria-expanded="false">Planning ahead? Show them</button></p><nav class="category-filters" aria-label="Recommendation categories"><a href="/explore/"${selectedCategory ? '' : ' aria-current="page"'}>All</a>${categories.map((category) => `<a href="/explore/?category=${encodeURIComponent(category.query)}&amp;season=${activeSeason}"${selectedCategory?.key === category.key ? ' aria-current="page"' : ''}>${escapeHTML(category.filterTitle ?? category.title.replace('Copenhagen with Children', 'Family'))}</a>`).join('')}</nav><section class="explore-map-wrap" aria-label="Neighbourhood map"><div id="neighbourhood-map" aria-label="Map showing the area around our apartment in Copenhagen"></div></section><main class="explore-content" id="recommendation-content"></main><a class="floating-home" href="/" aria-label="Return to the guide home">⌂</a>`);
+  installShell('explore', `<div class="explore-season"><span class="season-name" id="season-label">${activeSeason === 'summer' ? 'Summer guide' : 'Winter guide'}</span><div class="season-switch" role="group" aria-label="Guide edition"><button type="button" data-season="summer" aria-pressed="${activeSeason === 'summer'}">Summer</button><button type="button" data-season="winter" aria-pressed="${activeSeason === 'winter'}">Winter</button></div></div><p class="season-note" id="season-note"><span id="seasonal-count">${offSeasonCopy(offSeasonCount(activeSeason))}</span><button type="button" id="seasonal-toggle" aria-expanded="false">Planning ahead? Show them</button></p><nav class="category-filters" aria-label="Recommendation categories"><a href="/explore.html"${selectedCategory ? '' : ' aria-current="page"'}>All</a>${categories.map((category) => `<a href="/explore.html?category=${encodeURIComponent(category.query)}&amp;season=${activeSeason}"${selectedCategory?.key === category.key ? ' aria-current="page"' : ''}>${escapeHTML(category.filterTitle ?? category.title.replace('Copenhagen with Children', 'Family'))}</a>`).join('')}</nav><section class="explore-map-wrap" aria-label="Neighbourhood map"><div id="neighbourhood-map" aria-label="Map showing the area around our apartment in Copenhagen"></div></section><main class="explore-content" id="recommendation-content"></main><a class="floating-home" href="/" aria-label="Return to the guide home">⌂</a>`);
 
   const content = document.getElementById('recommendation-content');
   const seasonToggle = document.getElementById('seasonal-toggle');
@@ -225,7 +225,7 @@ function renderExplore(guideContent) {
     if (!selectedCategory) {
       const rows = categories.map((category) => {
         const more = category.count > 1 ? `and ${category.count - 1} more` : 'Open guide';
-        return `<a class="category-row" href="/explore/?category=${encodeURIComponent(category.query)}&amp;season=${activeSeason}">${category.image ? `<img src="${category.image}" alt="" loading="lazy">` : '<span class="category-placeholder" aria-hidden="true">CPH</span>'}<span class="category-row-copy"><span class="category-title">${escapeHTML(category.title)}</span><span class="category-pick">${escapeHTML(category.pick)}</span><span class="category-count">${escapeHTML(more)}</span></span><span class="category-arrow" aria-hidden="true">›</span></a>`;
+        return `<a class="category-row" href="/explore.html?category=${encodeURIComponent(category.query)}&amp;season=${activeSeason}">${category.image ? `<img src="${category.image}" alt="" loading="lazy">` : '<span class="category-placeholder" aria-hidden="true">CPH</span>'}<span class="category-row-copy"><span class="category-title">${escapeHTML(category.title)}</span><span class="category-pick">${escapeHTML(category.pick)}</span><span class="category-count">${escapeHTML(more)}</span></span><span class="category-arrow" aria-hidden="true">›</span></a>`;
       }).join('');
       const upcoming = includeOffSeason ? categories.flatMap((category) => {
         if (!category.section) return [];
@@ -241,8 +241,8 @@ function renderExplore(guideContent) {
           }));
       }) : [];
       const upcomingMarkup = upcoming.length ? `<section class="seasonal-upcoming"><h2>Seasonal picks to plan for</h2>${upcoming.map((pick) => `<article><p class="eyebrow">${escapeHTML(pick.category)}</p><h3>${escapeHTML(pick.name)}</h3><p>${escapeHTML(pick.description)}</p></article>`).join('')}</section>` : '';
-      const runningRow = '<a class="category-row" href="/running/"><img src="/assets/photos/explore/kastellet.webp" alt="" loading="lazy"><span class="category-row-copy"><span class="category-title">Running &amp; Walking</span><span class="category-pick">Routes from our door</span><span class="category-count">along the harbour</span></span><span class="category-arrow" aria-hidden="true">›</span></a>';
-      content.innerHTML = `<header class="explore-heading"><span class="explore-symbol" aria-hidden="true">◉</span><h1>Our Recommendations</h1><p>Hand-picked by Lise &amp; Sune</p></header><div class="category-list">${rows}${runningRow}</div>${upcomingMarkup}<section class="explore-next"><a href="/first-day/">Your First Day →</a><a href="/before-you-fly/">Before You Fly</a></section><p class="explore-footer">Photos: <a href="https://commons.wikimedia.org/wiki/File:162511_Julemarked_Kongens_Nytorv_Kobenhavn_0026_(31614091112).jpg" target="_blank" rel="noopener noreferrer">Johan Wessman / News Øresund</a> (CC BY 2.0); <a href="https://commons.wikimedia.org/wiki/File:Sm%C3%B8rrebr%C3%B8d_in_Copenhagen_01.jpg" target="_blank" rel="noopener noreferrer">Kritzolina</a> (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Kopenhagen_Mai_2009_PD_579.JPG" target="_blank" rel="noopener noreferrer">Dornum72</a> (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:Kastellet_(1).jpg" target="_blank" rel="noopener noreferrer">Joseolgon</a> (CC BY-SA 4.0). Other images are supplied by the venues.</p>`;
+      const runningRow = '<a class="category-row" href="/running.html"><img src="/assets/photos/explore.htmlkastellet.webp" alt="" loading="lazy"><span class="category-row-copy"><span class="category-title">Running &amp; Walking</span><span class="category-pick">Routes from our door</span><span class="category-count">along the harbour</span></span><span class="category-arrow" aria-hidden="true">›</span></a>';
+      content.innerHTML = `<header class="explore-heading"><span class="explore-symbol" aria-hidden="true">◉</span><h1>Our Recommendations</h1><p>Hand-picked by Lise &amp; Sune</p></header><div class="category-list">${rows}${runningRow}</div>${upcomingMarkup}<section class="explore-next"><a href="/first-day.html">Your First Day →</a><a href="/before-you-fly.html">Before You Fly</a></section><p class="explore-footer">Photos: <a href="https://commons.wikimedia.org/wiki/File:162511_Julemarked_Kongens_Nytorv_Kobenhavn_0026_(31614091112).jpg" target="_blank" rel="noopener noreferrer">Johan Wessman / News Øresund</a> (CC BY 2.0); <a href="https://commons.wikimedia.org/wiki/File:Sm%C3%B8rrebr%C3%B8d_in_Copenhagen_01.jpg" target="_blank" rel="noopener noreferrer">Kritzolina</a> (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Kopenhagen_Mai_2009_PD_579.JPG" target="_blank" rel="noopener noreferrer">Dornum72</a> (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:Kastellet_(1).jpg" target="_blank" rel="noopener noreferrer">Joseolgon</a> (CC BY-SA 4.0). Other images are supplied by the venues.</p>`;
       seasonToggle.textContent = includeOffSeason ? 'Hide off-season picks' : 'Planning ahead? Show them';
       seasonToggle.setAttribute('aria-expanded', String(includeOffSeason));
       return;
@@ -255,7 +255,7 @@ function renderExplore(guideContent) {
     content.append(section);
     const next = document.createElement('section');
     next.className = 'explore-next';
-    next.innerHTML = `${selectedCategory.key === 'essentials' ? '<a href="/essentials/">Apartment essentials →</a>' : ''}<a href="/running/">Running &amp; Walking Routes →</a><a href="/first-day/">Your First Day →</a><a href="/explore/">All recommendations</a>`;
+    next.innerHTML = `${selectedCategory.key === 'essentials' ? '<a href="/essentials.html">Apartment essentials →</a>' : ''}<a href="/running.html">Running &amp; Walking Routes →</a><a href="/first-day.html">Your First Day →</a><a href="/explore.html">All recommendations</a>`;
     content.append(next);
     applySeasonFilter();
   };
