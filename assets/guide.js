@@ -32,7 +32,7 @@ const routePages = {
   'check-in': {
     title: 'Check In',
     eyebrow: 'Arrive / Leave',
-    lead: 'Check-in from 15:00 · follow these steps to get settled.',
+    lead: 'Check in between 15:00 and 17:00 · follow these steps to get settled.',
     contentKey: 'checkin',
     image: '/assets/photos/explore/neighbourhood-poster.webp',
     imageAlt: 'A map of the neighbourhood around the apartment',
@@ -69,7 +69,7 @@ const routePages = {
     title: 'Arrive & Leave',
     eyebrow: 'Your stay',
     lead: 'Everything you need for check-in and check-out, in two quick guides.',
-    customContent: '<div class="route-card-grid"><a class="route-card" href="/check-in.html"><div><h2>Check In</h2><p>From 15:00 · Step-by-step arrival guide</p></div><span>Open arrival guide →</span></a><a class="route-card" href="/check-out.html"><div><h2>Check Out</h2><p>Leaving checklist and key return</p></div><span>Open departure guide →</span></a></div>',
+    customContent: '<div class="route-card-grid"><a class="route-card" href="/check-in.html"><div><h2>Check In</h2><p>Between 15:00 and 17:00 · Step-by-step arrival guide</p></div><span>Open arrival guide →</span></a><a class="route-card" href="/check-out.html"><div><h2>Check Out</h2><p>Leaving checklist and key return</p></div><span>Open departure guide →</span></a></div>',
   },
   'the-apartment': {
     title: 'The Apartment',
